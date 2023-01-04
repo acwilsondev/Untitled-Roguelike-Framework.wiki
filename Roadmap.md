@@ -29,9 +29,3 @@ URF will supply custom generic assets for users to use in their projects.
 * Sound and Music
 * 3D/2D entity representation
 * 3D/2D mapping
-
-# Questions Worth Answering
-
-* How do we integrate custom scripting without requiring a fork?
-
-* 
